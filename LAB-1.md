@@ -102,8 +102,7 @@ Here are the screenshot of all the features of this web application:
 
 * Obstacle mode will have randomly generated obstacles which kills the snake.
 
-https://github.com/dhairyachandra/CSEE-5590-Web-and-Mobile-Programming/blob/master/Web%20Programming/Lab%201/Snake%20Game/documentation/Piggcture%201.png
-
+![](https://github.com/dhairyachandra/CSEE-5590-Web-and-Mobile-Programming/blob/master/Web%20Programming/Lab%201/Snake%20Game/documentation/Piggcture%201.png)
 
 
 ## CODE
