@@ -37,59 +37,38 @@ We also explored different layouts for creating a much more effective applicatio
 
 # QUESTION 1
 
-We have used Bootstrap, HTML, CSS and javascript to make this web application.
-Here are the screenshot of all the features of this web application:
+In this application we have used Google API for the social login and displaying the details of the logged user.
 
-* Home page with course details and search bar
+* This is the login page where user has option to use Google Sign in
 
-![](https://github.com/dhairyachandra/CSEE-5590-Web-and-Mobile-Programming/blob/master/Web%20Programming/Lab%201/MOOC%20Web%20Application/Documentation/Screenshot%202020-03-11%20at%2010.46.36%20PM.png)
+![](https://github.com/dhairyachandra/CSEE-5590-Web-and-Mobile-Programming/blob/master/Mobile%20Programming/Lab2/Documentation/Task%201/Screenshot%202020-05-11%20at%207.42.22%20PM.png)
 
-* Here are the list of courses with two buttons enroll now and view details
+* This is the user registration page where user has to fill email address and password
 
-![](https://github.com/dhairyachandra/CSEE-5590-Web-and-Mobile-Programming/blob/master/Web%20Programming/Lab%201/MOOC%20Web%20Application/Documentation/Screenshot%202020-03-11%20at%2010.49.00%20PM.png)
+![](https://github.com/dhairyachandra/CSEE-5590-Web-and-Mobile-Programming/blob/master/Mobile%20Programming/Lab2/Documentation/Task%201/Screenshot%202020-05-11%20at%207.43.33%20PM.png)
 
-* I have made categories and subcategories in navigation bar
+* When user click on Google Sign in then the account will be fetched from the device and user have to choose any of their google account
 
-![](https://github.com/dhairyachandra/CSEE-5590-Web-and-Mobile-Programming/blob/master/Web%20Programming/Lab%201/MOOC%20Web%20Application/Documentation/Screenshot%202020-03-11%20at%2010.55.51%20PM.png)
+![](https://github.com/dhairyachandra/CSEE-5590-Web-and-Mobile-Programming/blob/master/Mobile%20Programming/Lab2/Documentation/Task%201/Screenshot%202020-05-11%20at%207.43.44%20PM.png)
 
-* Subcategory page like I clicked on Python
+* Log in user will have all details like: Image, Name, Email ID, Unique ID, University and logout button
 
-![](https://github.com/dhairyachandra/CSEE-5590-Web-and-Mobile-Programming/blob/master/Web%20Programming/Lab%201/MOOC%20Web%20Application/Documentation/Screenshot%202020-03-11%20at%2010.56.51%20PM.png)
-
-* Login and register page with guest login
-
-![](https://github.com/dhairyachandra/CSEE-5590-Web-and-Mobile-Programming/blob/master/Web%20Programming/Lab%201/MOOC%20Web%20Application/Documentation/Screenshot%202020-03-11%20at%2010.59.05%20PM.png)
-
-![](https://github.com/dhairyachandra/CSEE-5590-Web-and-Mobile-Programming/blob/master/Web%20Programming/Lab%201/MOOC%20Web%20Application/Documentation/Screenshot%202020-03-11%20at%2010.59.55%20PM.png)
-
-* Guest login page
-
-![](https://github.com/dhairyachandra/CSEE-5590-Web-and-Mobile-Programming/blob/master/Web%20Programming/Lab%201/MOOC%20Web%20Application/Documentation/Screenshot%202020-03-11%20at%2011.01.04%20PM.png)
-
-* User login with dashboard feature
-
-![](https://github.com/dhairyachandra/CSEE-5590-Web-and-Mobile-Programming/blob/master/Web%20Programming/Lab%201/MOOC%20Web%20Application/Documentation/Screenshot%202020-03-11%20at%2011.05.24%20PM.png)
-
-* Orders page with checkout option
-
-![](https://github.com/dhairyachandra/CSEE-5590-Web-and-Mobile-Programming/blob/master/Web%20Programming/Lab%201/MOOC%20Web%20Application/Documentation/Screenshot%202020-03-11%20at%2011.06.26%20PM.png)
-
-* My course page so that logined user can see their enrolled courses
-
-![](https://github.com/dhairyachandra/CSEE-5590-Web-and-Mobile-Programming/blob/master/Web%20Programming/Lab%201/MOOC%20Web%20Application/Documentation/Screenshot%202020-03-11%20at%2011.07.04%20PM.png)
+![](https://github.com/dhairyachandra/CSEE-5590-Web-and-Mobile-Programming/blob/master/Mobile%20Programming/Lab2/Documentation/Task%201/Screenshot%202020-05-11%20at%207.44.21%20PM.png)
 
 ## CODE
-* Login page popup
 
-![](https://github.com/dhairyachandra/CSEE-5590-Web-and-Mobile-Programming/blob/master/Web%20Programming/Lab%201/MOOC%20Web%20Application/Documentation/Screenshot%202020-03-11%20at%2011.08.34%20PM.png)
+* This is the main activity code where user has to choose Google Sign in and the Google API is called on the main activity.
 
-* Navigation bar with course and submenu
+![](https://github.com/dhairyachandra/CSEE-5590-Web-and-Mobile-Programming/blob/master/Mobile%20Programming/Lab2/Documentation/Task%201/main.png)
 
-![](https://github.com/dhairyachandra/CSEE-5590-Web-and-Mobile-Programming/blob/master/Web%20Programming/Lab%201/MOOC%20Web%20Application/Documentation/Screenshot%202020-03-11%20at%2011.09.32%20PM.png)
+* When the user is logged in then the multiple details will be shown to the user like:
+1. Profile picture 
+2. Full Name
+3. Email ID
+4. Unique ID
+5. University Name
 
-* Our courses section
-
-![](https://github.com/dhairyachandra/CSEE-5590-Web-and-Mobile-Programming/blob/master/Web%20Programming/Lab%201/MOOC%20Web%20Application/Documentation/Screenshot%202020-03-11%20at%2011.11.11%20PM.png)
+![](https://github.com/dhairyachandra/CSEE-5590-Web-and-Mobile-Programming/blob/master/Mobile%20Programming/Lab2/Documentation/Task%201/profile.png)
 
 # QUESTION 2
 
@@ -150,10 +129,5 @@ In this application we have used all the multiple components of our mobile devic
 ![](https://github.com/dhairyachandra/CSEE-5590-Web-and-Mobile-Programming/blob/master/Mobile%20Programming/Lab2/Documentation/Task%202/Code/News.png)
 
 # CONCLUSION 
-We have learned how to make front end web applications. Learned how to use google search API and making a snake game using angular.
+We have learned how to make mobile applications using multiple android permissions like: camera, location, microphone etc. Worked with multiple layouts to make application according to the needs. Also learned how to fetch data from API.
 
-* GITHUB: https://github.com/dhairyachandra/CSEE-5590-Web-and-Mobile-Programming/tree/master/Web%20Programming/Lab%201
-
-* GITHUB WIKI: https://github.com/dhairyachandra/CSEE-5590-Web-and-Mobile-Programming/wiki/LAB-1
-
-* YOUTUBE: https://youtu.be/doTc8XcGQCQ 
